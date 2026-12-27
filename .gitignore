@@ -1,0 +1,49 @@
+
+# Java backend
+backend/target/
+*.class
+*.log
+
+# React frontend
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+frontend/.vite/
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.jks
+*.p12
+**/application-local.properties
+**/application-secret.properties
+**/secrets.properties
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Private database backups
+*.dump
+*.bak
+database/data.sql
+database/backups/
+
+# Private screenshots
+screenshots/
+
+# Temporary files
+*.tmp
+*.swp
+
+# Original Spring Boot template
+/safeher/
